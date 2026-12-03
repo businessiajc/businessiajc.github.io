@@ -1,0 +1,11 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://businessiajc.github.io/sitemap.xml
+Sitemap: https://businessiajc.github.io/appel-interdit/sitemap.xml
+Sitemap: https://businessiajc.github.io/depot-de-garantie/sitemap.xml
+Sitemap: https://businessiajc.github.io/impot-apprenti/sitemap.xml
+Sitemap: https://businessiajc.github.io/outil-mail/sitemap.xml
+Sitemap: https://businessiajc.github.io/outils-tpe/sitemap.xml
+Sitemap: https://businessiajc.github.io/fiches-it/sitemap.xml
+Sitemap: https://businessiajc.github.io/cockpit/sitemap.xml
